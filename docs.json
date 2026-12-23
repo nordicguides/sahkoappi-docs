@@ -1,0 +1,28 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "SahkoAppi",
+  "colors": {
+    "primary": "#095BD3"
+  },
+  "navigation": {
+    "pages": [
+      "index",
+      "porssisahko-vai-kiintea-sahkosopimus",
+      "perusmaksu-kulutus-ja-sahkolaskun-osat"
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "SahkoAppi",
+        "href": "https://sahkoappi.fi/"
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "website": "https://sahkoappi.fi/"
+    }
+  }
+}
